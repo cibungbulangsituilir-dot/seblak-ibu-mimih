@@ -250,7 +250,7 @@ with col_keranjang:
                         f"*TOTAL TAGIHAN: Rp {total_akhir:,}*"
                     )
                     # Ganti dengan nomor WhatsApp Warung Seblak Ibu Mimih (format 628...)
-                    nomor_wa = "6281234567890"
+                    nomor_wa = "6285817760307"
                     url_wa = f"https://wa.me/{nomor_wa}?text={urllib.parse.quote(pesan_wa)}"
 
                     st.success("Pesanan siap dikirim!")

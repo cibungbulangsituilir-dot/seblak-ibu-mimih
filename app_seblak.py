@@ -211,7 +211,7 @@ with col_keranjang:
 
             # Perhitungan Akhir
             diskon = int(total_belanja * 0.10) if total_belanja >= 50000 else 0
-            ongkir = 0 if total_belanja >= 30000 else 8000
+            ongkir = 0 if total_belanja >= 30000 else 5000
             total_akhir = total_belanja - diskon + ongkir
 
             st.write(f"Subtotal Menu : **Rp {total_belanja:,}**")
